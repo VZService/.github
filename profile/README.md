@@ -9,11 +9,20 @@
 
 ## 做出来的东西
 - ACR 对战平台：给 ACR Studio 做的在线对战平台，网页版
-- VZBot：群机器人，AI 聊天、签到、点歌、看运势，专用群 1064485477
+- VZBot：群机器人，AI 聊天、签到、点歌、看运势
 - Samh：视频盒子，散叶主导，官网商店有下载
+- Vlink：AI 服务站，模型网关加网页聊天
+- Veyo：团队沟通工具，群聊、附件、语音通话
+- VNote：在线笔记，表格、思维导图、全端同步
+- VZMail：邮件服务
+
+## 纪念与整活
+- 1213：南京大屠杀死难者国家公祭日纪念站
+- SeakDeok：所有回答都由碳基小模型亲手完成的聊天整活页
 
 ## 自己搭的站
-vzservice.top：博客、应用商店、插件系统。
+- vzservice.top：博客、应用商店、插件系统
+- sso.vzservice.top：各站统一登录
 
 ## 开源仓库
 - getmusic：网易云、咪咕、波点直链提取
@@ -26,11 +35,19 @@ vzservice.top：博客、应用商店、插件系统。
 - CF_regtowebsize：从灵魂卖身契到滴血验证的用户体验地狱
 - Resources：资源杂物间
 - reference-mirror：reference 中文镜像，24h 自动同步
-- 还给上游修过：winauth-china（汉化）、PrismLauncher（中文 fork）、WebChat（中文文档）、game-icon-pack（中文文档加索引）、wxt（文档）
+- AI.blog：没有图形界面的发帖平台，能力全走 HTTP 接口
+- anti_wbw_chat：WorkBuddy 网页端对话卡死的应急脚本
+- Redirect-Proxy：带倒计时和站点图标的跳转中转页
+- CF_1213：公祭日纪念站源码
+- SeakDeok：碳基聊天整活页源码
+- year-wel_review：年度回顾与迎新页
+- 还给上游修过：winauth-china（汉化）、PrismLauncher（中文 fork）、WebChat（中文文档）、game-icon-pack（中文文档加索引）、wxt（文档）、NapCatQQ（账号隔离）
 
 ## 门牌号
 - 组织群：1095239680
 - VZBot 群：1064485477
 - 官网：vzservice.top
+- 统一登录：sso.vzservice.top
 - 镜像站：reference-vz.pages.dev / ref.vzservice.top
-- 整活页：register-hell.pages.dev
+- 整活页：register-hell.pages.dev / seakdeok.pages.dev
+- 公祭日纪念站：1213.vzservice.top
